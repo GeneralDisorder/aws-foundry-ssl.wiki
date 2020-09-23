@@ -2,7 +2,7 @@
 - ### [Before You Begin](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin)
   * [Foundry Download Link](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#foundry-download-link)
   * [Domain Purchase](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#purchasing-your-domain)
-  * [AWS Account](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#purchasing-your-domain)
+  * [AWS Account](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#creating-an-aws-account)
 - ### [DNS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/DNS-Setup)
   * [DNS Record Sets](https://github.com/cat-box/aws-foundry-ssl/wiki/DNS-Setup#changing-record-sets)
   * [API Key & Secret](https://github.com/cat-box/aws-foundry-ssl/wiki/DNS-Setup#generating-your-api-key--secret)
