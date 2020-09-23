@@ -1,5 +1,8 @@
 - ### [Home](https://github.com/cat-box/aws-foundry-ssl/wiki)
 - ### [Before You Begin](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin)
+  * [Foundry Download Link](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#foundry-download-link)
+  * [Domain Purchase](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#purchasing-your-domain)
+  * [AWS ACcount](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#purchasing-your-domain)
 - ### [Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair)
 - ### [DNS Settings](https://github.com/cat-box/aws-foundry-ssl/wiki/DNS-Settings)
   * [DNS Record Sets](https://github.com/cat-box/aws-foundry-ssl/wiki/DNS-Settings#changing-record-sets)
