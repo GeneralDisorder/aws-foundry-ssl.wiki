@@ -43,19 +43,19 @@ Depending on your planned setup, you will need to set the records differently. R
 ### **A.** You are creating a webserver (content domain and subdomain).<br />E.g. you would like for this server to make you a home page at **example.com**.
 Follow these steps if you are starting from scratch and have just purchased your domain.
 
-4. In the Host Record Section, add the subdomain record <br />
+4. In the Host Record Section, create a CNAME record where "host" is www (highlighted in green)<br />
 You can leave the values at 0.0.0.0<br /> 
-![Final DNS Webserver](https://i.imgur.com/dy8G8c6.png)<br />
-5. Copy this value into a text file and label it "Subdomain" for easy reference later.
-6. Keep this page open and move to [API Key & Secret Instructions](#namecheap-1) below.
+![Final DNS Webserver](https://i.imgur.com/BMywR5N.png)<br />
+5. Scroll down to the Dynamic DNS Section and add an A record for your subdomain (highlighted in blue)
+6. Copy this value into a text file and label it "Subdomain" for easy reference later
+7. Keep this page open and move to [API Key & Secret Instructions](#namecheap-1) below.
 
 ### **B.** You are **only** creating a subdomain for foundry and not a webserver<br /> E.g. you already have content on your domain hosted elsewhere.
 
-4. Create a CNAME for www
-5. Scroll down to the Dynamic DNS Section, and add a subdomain record only<br /> 
+4. Scroll down to the Dynamic DNS Section, and add an A record for your subdomain only<br /> 
 You can leave the values at 0.0.0.0 <br /> 
 ![Final DNS Subdomain](https://i.imgur.com/DSZHhld.png)
-6. Keep this page open and move to [API Key & Secret Instructions](#namecheap-1) below.
+5. Keep this page open and move to [API Key & Secret Instructions](#namecheap-1) below.
 
 # Generating Your API Key & Secret
 ## Amazon (Route53)
