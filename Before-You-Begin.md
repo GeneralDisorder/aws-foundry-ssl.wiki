@@ -1,95 +1,93 @@
-### On This Page
-- [Changing Record Sets](#changing-record-sets)
-  * [Google](#google)
-  * [NameCheap](#namecheap)
-- [Generating Your API Key & Secret](#generating-your-api-key--secret)
-  * [Amazon (Route53)](#amazon-route53)
-  * [GoDaddy](#godaddy)
-  * [Google](#google-1)
-  * [NameCheap](#namecheap-1)
+# Setup Prerequisites
+You will need a few things handy to setup the AWS instance. I have additional information on some of the items below.
+- [Foundry Download Link](#Foundry-Website-to-Google-Drive)
+- [Purchased Domain](#purchasing-your-domain)
+- [AWS Account](#creating-an-aws-account)
 
-## If Amazon (Route53) is your domain registrar, you can skip this page and continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions page.
+# Foundry Download Link
 
-# Changing Record Sets
-If you are using Google or NameCheap, you will need to manually add records to your DNS before generating your API Key & Secret. These are the manual steps which I referenced earlier. If you are using GoDaddy, move on to [Generating Your API Key & Secret](#godaddy)
+## Patreon
+1. Go to your patreon page and grab the link for the Linux version of foundry. <br /> It should look like this:
+`https://foundryvtt.s3-us-west-2.amazonaws.com/releases/[AccessKey]/FoundryVirtualTabletop-linuxx64.zip`
+2. Copy and paste this into a text file for easy reference later.
 
-## Google
-1. Login to Google if you haven't already
-2. Visit https://domains.google.com/registrar/ to edit your records
-3. Click "Manage" for your domain<br />
-![Manage Records](https://i.imgur.com/tNxi2YM.png)
-4. Click "DNS" <br />
-![DNS](https://i.imgur.com/KdRWX94.png)
-5. Add a Synthetic Record. Choose Dynamic DNS in the drop down, and enter your subdomain in the field. <br />
-This subdomain will become the URL used to access foundry. In this example, the final URL would be **foundry.example.com**<br />
-Copy this value into a text file and label it "Subdomain" for easy reference later.<br/>
-![subdomain record](https://i.imgur.com/VT0Rxqq.png)
-6. Add a Synthetic Record. Choose Dynamic DNS in the drop down, and enter **@** in the field. <br />
-If you are already hosting content on your domain, you can skip this step.<br />
-![@ record](https://i.imgur.com/ONh7SSH.png)
-7. Add a custom resource record exactly like the image below. Change **example.com** to your own domain name.<br />
-If you are already hosting content on your domain, you can skip this step.<br />
-![www record](https://i.imgur.com/R6m6XZs.png)
-8. Keep this page open and move on to the [API Key & Secret Instructions](#google-1) below.
+## Foundry Website to Google Drive
+1. Download the Linux installation zip from https://foundryvtt.com/
+2. Upload the zip file to Google Drive.
+3. Right click the file, and then click “Get Link”.
+4. Click where it says “Restricted” and change this to “Anyone with the link”
+5. Click “Copy link” and paste this into a text file for easy reference later.
 
-## NameCheap
-1. Login to NameCheap if you haven't already
-2. From the Account drop menu in the top right, click "Domain List" <br />
-![Account](https://i.imgur.com/efBCqlI.png)
-3. Click the house icon for your domain and choose "Advanced DNS"
-![DNS](https://i.imgur.com/eo1yUCZ.png)
+# Purchasing Your Domain
+ 
+I have provided support for 4 domain registrars at this time: Amazon, GoDaddy, NameCheap, and Google. 
 
-Depending on your planned setup, you will need to set the records differently. Read both option A and B to determine which scenario you are in, and follow the steps below
-### **A.** You are creating a webserver (content domain and subdomain).<br />E.g. you would like for this server to make you a home page at **example.com**.
-Follow these steps if you are starting from scratch and have just purchased your domain.
+If you don't currently own a domain, my top recommendation is Amazon (Route53) followed by GoDaddy strictly for ease of purchase and setup. Please note, NameCheap and Google will require **extra manual setup steps** since their API's do not currently offer the tools needed for complete automation. 
 
-4. In the Host Record Section, create a CNAME record where "host" is www (highlighted in green)<br />
-You can leave the values at 0.0.0.0<br /> 
-![Final DNS Webserver](https://i.imgur.com/BMywR5N.png)<br />
-5. Scroll down to the Dynamic DNS Section and add an A record for your subdomain (highlighted in blue)
-6. Copy this value into a text file and label it "Subdomain" for easy reference later
-7. Keep this page open and move to [API Key & Secret Instructions](#namecheap-1) below.
+You will know the domain registration is complete when you receive a confirmation email.
 
-### **B.** You are **only** creating a subdomain for foundry and not a webserver<br /> E.g. you already have content on your domain hosted elsewhere.
+- [Amazon (Route53)](#amazon-route53)
+- [GoDaddy](#godaddy)
+- [Google](#google)
+- [NameCheap](#namecheap)
 
-4. Scroll down to the Dynamic DNS Section, and add an A record for your subdomain only<br /> 
-You can leave the values at 0.0.0.0 <br /> 
-![Final DNS Subdomain](https://i.imgur.com/DSZHhld.png)
-5. Keep this page open and move to [API Key & Secret Instructions](#namecheap-1) below.
-
-# Generating Your API Key & Secret
 ## Amazon (Route53)
-Route53 does not require an API Key or Secret. The template will take care of this, you can continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions
+**Things to Note**
+- Route53 charges a continuous cost for hosting on their site
+- https://aws.amazon.com/route53/pricing/
+
+**Instructions**
+1. Sign in to [AWS](https://aws.amazon.com). Sign up for an account if you don't already have one.
+2. From the AWS Management Console, search "Route 53" and select Route 53 from the results.
+3. On the left-hand side, locate and click "Registered domains".
+4. Click the the blue button "Register Domain".
+5. Search for the domain you would like to purchase. <br />
+Note: when searching for your domain, notice that you can change the top level domain (e.g. .com .org .ca) using the dropdown on the right of the search box.
+6. When you have found an available domain name, click "Add to Cart" 
+7. Click Continue and fill out your contact details for the domain registration
+8. Read and accept the ToS and finish up the purchase.
 
 ## GoDaddy
-1. Log in to GoDaddy if you haven't already.
-2. Visit https://developer.godaddy.com/keys to generate an API key and secret. 
-3. Click "Create New API Key". <br />
-![Create New API Key](https://i.imgur.com/CX4ysM0.png)
-4. **Switch the toggle to Production.** <br />
-ote is intended for testing environments and API calls WILL NOT WORK if you choose this.
-5. (Optional) Give the key a descriptive name. <br />
-![Production](https://i.imgur.com/ghv9iFO.png)
-6. Click Next.  
-7. Copy the API key and secret somewhere safe, and do not share these keys with anyone.  <br /> 
-**Note:** you will not be able to retrieve the secret again from GoDaddy once you close the page.
-8. Continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions.  
+**Things to Note**
+- Read GoDaddy pricing carefully, the promotional cost for the **first year** is ONLY if you buy 2+ year ownership
+
+1. Sign in to [GoDaddy](https://godaddy.com). Sign up for an account if you don't already have one.
+2. From the home page, search for the domain you would like to purchase.
+3. When you have found an available domain name, click "Add to Cart."
+4. Click "Checkout Now" in the top right corner.
+5. (Optional) Select "No Thanks" for Domain Ownership Protection. You will not need it for this deployment. <br />
+![No Thanks](https://i.imgur.com/9eMmYZ4.jpg)
+6. Uncheck "Start your website for FREE". <br />
+![Website](https://i.imgur.com/MDjWell.jpg)
+7. Click "Continue to Cart". <br />
+Note: You do not need to "create an email address that matches your domain."
+8. Fill out the form for the domain registration and finish up the purchase.
 
 ## Google
-You must have manually created the records first before continuing with this section.
+**Things to Note**
+- There are additional manual steps later required for google domains
 
-1. Navigate to the DNS management console
-2. Expand the records to show the username and password for the Dynamic DNS records you created.
-![Expanded DNS Records](https://i.imgur.com/4jLZ312.png)
-3. Copy the Username and Password somewhere safe, and do not share these keys with anyone. <br />
-**Note**: If you change the username and password after setting up foundry, your 
-4. Continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions. 
+1. Sign in to [Google](https://domains.google.com/registrar/). Sign up for an account if you don't already have one.
+2. Click "Find the perfect one"
+3. Search for the domain you would like to purchase
+4. When you have found an available domain name, click the shopping cart icon to add to cart.
+5. In the top right, click the cart icon to go to the shopping cart.
+6. Click "Enter Info" if prompted.<br />
+![Enter info](https://i.imgur.com/M5gdhhD.jpg)
+7. Read and accept the ToS and finish up the purchase.
+
 
 ## NameCheap
-1. Navigate to the Dynamic DNS management console
-2. Scroll down to Dynamic DNS
-3. Copy the "Dynamic DNS Password" somewhere safe, and do not share the key with anyone. <br />
-![DDNS Password Namecheap](https://i.imgur.com/QqpMLQx.png)
-4. Continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions. 
+**Things to Note**
+- There are additional manual steps later required for NameCheap domains
 
-[Back to Top](#On-This-Page)
+1. Sign in to [NameCheap](https://www.namecheap.com). Sign up for an account if you don't already have one 
+2. Search for the domain you would like to purchase
+3. When you have found an available domain name, click "Add to cart."
+4. Go to your shopping cart and click "Confirm Order"
+5. Fill out the form for the domain registration and finish up the registration
+
+# Creating an AWS Account
+Not much to it here! If you don't already have one, make an AWS account to host foundry.
+
+If you're making a new account, you will have access to "free tier" for a year. Read up on them here https://aws.amazon.com/free.
