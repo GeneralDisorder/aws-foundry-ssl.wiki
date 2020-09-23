@@ -1,7 +1,16 @@
-# Deployment
-In this section we will deploy the Foundry server in its entirety. 
+### On This Page
+- [Deployment](#deployment)
+- [Parameter Definitions](#parameter-definitions)
+  * [Base Configuration Parameters](#base-configuration-parameters)
+  * [SSL Configuration Parameters](#ssl-configuration-parameters)
+    + [Amazon (Route53)](#amazon-(route53))
+    + [GoDaddy](#godaddy)
+    + [Google](#google)
+    + [NameCheap](#namecheap)
 
-Based on where you purchased your domain, download the template here.
+# Deployment
+## Download the CloudFormation template from this [Google Drive Folder]()
+In this section we will deploy the Foundry server in its entirety. 
 
 1. If you haven’t already, log in to AWS.
 2. From the AWS homepage, search “CloudFormation” and then select the result. <br />
@@ -14,6 +23,8 @@ Based on where you purchased your domain, download the template here.
 
 
 # Parameter Definitions
+I have separated the parameters by the domain registrar specific parameters. Base Configuration Parameters and SSL Configuration Parameters are universal and apply to ALL domain registars. Make sure you look under **your** domain registrar for additional information about the paramaters.
+
 ## Base Configuration Parameters
 | Parameter | Description|
 | --- | --- |
@@ -45,10 +56,10 @@ There are no Route53 specific parameters in this template.
 ### Google
 | Parameter | Description|
 | --- | --- |
-| APIKey | This is the **subdomain** API Key retrieved from Google |
-| APISecret | This is the matching **subdomain** API Secret retrieved from Google |
-| GoogleAPIKey | This is the **domain** API Key retrieved from Google |
-| GoogleAPISecret | This is the matching **domain** API Secret retrieved from Google |
+| APIKey | This is the **subdomain** API Key retrieved from Google <br /> For example, this would be the Username for foundry.example.com|
+| APISecret | This is the matching **subdomain** Password retrieved from Google <br /> For example, this would be the Password for foundry.example.com|
+| GoogleAPIKey | This is the **domain** Username retrieved from Google <br /> For example, this would be the Username for example.com |
+| GoogleAPISecret | This is the matching **domain** API Secret retrieved from Google <br /> For example, this would be the Password for example.com|
 
 ### NameCheap
 | Parameter | Description|
