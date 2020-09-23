@@ -1,6 +1,7 @@
 # Setup Prerequisites
 You will need a few things handy to setup the AWS instance. I have additional information on some of the items below.
 - [Purchased Domain](#purchasing-your-domain)
+- [Foundry Download Link](#Foundry-Website-to-Google-Drive)
 - [AWS Account](#creating-an-aws-account)
 
 # Purchasing Your Domain
@@ -50,6 +51,20 @@ Note: You do not need to "create an email address that matches your domain"
 ## Google
 
 ## NameCheap
+
+# Foundry Download Link
+
+## Patreon
+1. Go to your patreon page and grab the link for the Linux version of foundry. <br /> It should look like this:
+`https://foundryvtt.s3-us-west-2.amazonaws.com/releases/[AccessKey]/FoundryVirtualTabletop-linuxx64.zip`
+2. Copy and paste this into a text file for easy reference later..
+
+## Foundry Website to Google Drive
+1. Download the Linux installation zip from https://foundryvtt.com/
+2. Upload the zip file to Google Drive.
+3. Right click the file, and then click “Get Link”.
+4. Click where it says “Restricted” and change this to “Anyone with the link”
+5. Click “Copy link” and paste this into a text file for easy reference later.
 
 # Creating an AWS Account
 Not much to it here! If you don't already have one, make an AWS account to host foundry.
