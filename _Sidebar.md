@@ -4,7 +4,7 @@
 
 ### [Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair)
 
-### [API Key & Secret](https://github.com/cat-box/aws-foundry-ssl/wiki/API-Keys)
+### [DNS Settings](https://github.com/cat-box/aws-foundry-ssl/wiki/DNS-Settings)
 
 ### [CloudFormation](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment)
 [Parameter Definitions](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#parameter-definitions)
