@@ -2,7 +2,7 @@
 
 ### [Before You Begin](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin)
 
-### [Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/Generating-an-SSH-Key-Pair)
+### [Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair)
 
 ### [API Key & Secret](https://github.com/cat-box/aws-foundry-ssl/wiki/API-Keys)
 
