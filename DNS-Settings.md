@@ -64,10 +64,12 @@ Route53 does not require an API Key or Secret. The template will take care of th
 ## GoDaddy
 1. Log in to GoDaddy if you haven't already.
 2. Visit https://developer.godaddy.com/keys to generate an API key and secret. 
-3. Click "Create New API Key".
+3. Click "Create New API Key". <br />
+![Create New API Key](https://i.imgur.com/CX4ysM0.png)
 4. **Switch the toggle to Production.** <br />
 ote is intended for testing environments and API calls WILL NOT WORK if you choose this.
-5. (Optional) Give the key a descriptive name. You won't be able to change this afterwards. 
+5. (Optional) Give the key a descriptive name. <br />
+![Production](https://i.imgur.com/ghv9iFO.png)
 6. Click Next.  
 7. Copy the API key and secret somewhere safe, and do not share these keys with anyone.  <br /> 
 **Note:** you will not be able to retrieve the secret again from GoDaddy once you close the page.
