@@ -10,6 +10,7 @@
 - ### [CloudFormation](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment)
   * [Deployment](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#deployment)
   * [Parameter Definitions](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#parameter-definitions)
+- ### [Accessing Foundry](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry)
 - ### [Transferring Files](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files)
   * [WinSCP](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files#winscp)
   * [FileZilla](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files#filezilla)
