@@ -38,7 +38,9 @@ I have separated the parameters by the domain registrar specific parameters. Bas
 | FullyQualifiedDomainName | This is the domain which you purchased from the domain registrar. Do not add https:// or www to this field. <br /> For example, if you purchased the domain **example.com**, just enter **example.com** |
 | SubdomainName   | This will determine the URL you type into the browser to access Foundry. This is NOT the full subdomain. Do not append the FullyQualifiedDomainName value to this field. <br />For example, if you would like the URL of the final link to be **foundry.example.com**, just enter **foundry**| 
 | DomainRegistrar | Choose the domain registrar from which you purchased your domain from |
-| WebServerBool | This determines whether or not the script configures your domain to point to the ec2 instance<br />**True**: You are starting from scratch and do not have any configurations in your domain registrar's DNS settings <br />**False**: You have an existing domain which is pointing to another IP address |
+| WebServerBool | This determines whether or not the script configures your base domain to point to the ec2 instance's web server. This means you can host a basic website on the instance as well. <br />
+**True**: Enables the webserver, and requires 2 additional DNS records be created. See the DNS setup section for details. <br />
+**False**: Only configures the subdomain you chose to point to the EC2 instance, leaving the primary domain free for you to point to a different IP. |
 
 ### Amazon (Route53)
 There are no Route53 specific parameters in this template.
