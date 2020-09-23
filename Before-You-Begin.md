@@ -1,14 +1,20 @@
 # Setup Prerequisites
 You will need a few things handy to setup the AWS instance. I have additional information on some of the items below.
-- Domain Registrar Credentials
-- AWS Account
-- Purchased Domain
+- [Purchased Domain](#purchasing-your-domain)
+- [AWS Account](#creating-an-aws-account)
 
 # Purchasing Your Domain
  
 I have provided support for 4 domain registrars at this time: Amazon, GoDaddy, NameCheap, and Google. 
 
 If you don't currently own a domain, my top recommendation is Amazon (Route53) followed by GoDaddy strictly for ease of purchase and setup. Please note, NameCheap and Google will require **extra manual setup steps** since their API's do not currently offer the tools needed for complete automation. 
+
+You will know the domain registration is complete when you receive a confirmation email.
+
+- [Amazon (Route53)](#amazon--route53-)
+- [GoDaddy](#godaddy)
+- [Google](#google)
+- [NameCheap](#namecheap)
 
 ## Amazon (Route53)
 **Things to Note**
@@ -30,7 +36,6 @@ Note: when searching for your domain, notice that you can change the top level d
 **Things to Note**
 - Read GoDaddy pricing carefully, the promotional cost for the **first year** is ONLY if you buy 2+ year ownership
 
-
 1. Login to [GoDaddy](https://godaddy.com). Sign up for an account if you don't already have one
 2. From the home page, search for the domain you would like to purchase
 3. When you have found an available domain name, click "Add to Cart"
@@ -45,3 +50,8 @@ Note: You do not need to "create an email address that matches your domain"
 ## Google
 
 ## NameCheap
+
+# Creating an AWS Account
+Not much to it here! If you don't already have one, make an AWS account to host foundry.
+
+If you're making a new account, you will have access to "free tier" for a year. Read up on them here https://aws.amazon.com/free.
