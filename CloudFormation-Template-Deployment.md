@@ -31,6 +31,10 @@ Based on where you purchased your domain, download the template here.
 
 ### Amazon (Route53)
 There are no Route53 specific parameters in this template.
+| Parameter | Description|
+| --- | --- |
+| APIKey | Leave this field blank |
+| APISecret | Leave this field blank |
 
 ### GoDaddy
 | Parameter | Description|
