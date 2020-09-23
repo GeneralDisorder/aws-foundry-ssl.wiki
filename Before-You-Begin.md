@@ -27,7 +27,20 @@ Note: when searching for your domain, notice that you can change the top level d
 8. Read and accept the ToS and finish up the purchase
 
 ## GoDaddy
-1. Visit https://godaddy.com
+**Things to Note**
+- Read GoDaddy pricing carefully, the promotional cost for the **first year** is ONLY if you buy 2+ year ownership
+
+
+1. Login to [GoDaddy](https://godaddy.com). Sign up for an account if you don't already have one
+2. From the home page, search for the domain you would like to purchase
+3. When you have found an available domain name, click "Add to Cart"
+4. Click "Checkout Now" in the top right corner
+5. (Optional) Select "No Thanks" for Domain Ownership Protection. You will not need it for this deployment
+6. Uncheck "Start your website for FREE" 
+7. Click "Continue to Cart" <br />
+Note: You do not need to "create an email address that matches your domain"
+8. Fill out the form for the domain registration and finish up the purchase
+
 
 ## Google
 
