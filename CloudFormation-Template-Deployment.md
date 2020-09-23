@@ -1,0 +1,53 @@
+# Deployment
+In this section we will deploy the Foundry server in its entirety. 
+
+Based on where you purchased your domain, download the template here.
+
+1. If you haven’t already, log in to AWS.
+2. From the AWS homepage, search “CloudFormation” and then select the result. <br />
+![Cloud Formation](https://i.imgur.com/tVXqqZ5.jpg)
+3. From the CloudFormation dashboard locate the “Create Stack” button. Click it and then select “With new resources (standard)”.
+4. On the next page use the options “Template is ready” and “Upload a template file”, <br />
+![Stack Resources](https://i.imgur.com/dydd1vE.jpg)
+5. Choose the template file to upload then click “Next”.
+6. Fill in all the parameters for the stack details. Most of them have fairly detailed descriptions already, but I have provided clarification on some of the options below.
+
+
+# Parameter Definitions
+## Base Configuration Parameters
+| Parameter | Description|
+| --- | --- |
+| AdminUserPW    | This script creates an admin user in your AWS account, so you do not need to always use the root account. This will be the password for this account. |
+| FoundryDownloadLink   | This parameter needs to either be your Patreon download link, or a **public** Google Drive upload of the Linux installation files. | 
+
+
+## SSL Configuration Parameters
+| Parameter | Description|
+| --- | --- |
+| FullyQualifiedDomainName | This is the domain which you purchased from the domain registrar. Do not add https:// or www to this field. |
+| SubdomainName   | This will determine the URL you type into the browser to access Foundry. This is NOT the full subdomain. Do not append the FullyQualifiedDomainName value to this field.| 
+| DomainRegistrar | Choose the domain registrar from which you purchased your domain from |
+| WebServerBool | This determines whether or not the script configures your domain to point to the ec2 instance<br />**True**: You are starting from scratch and do not have any configurations in your domain registrar's DNS settings <br />**False**: You have an existing domain which is pointing to another IP address |
+
+### Amazon (Route53)
+There are no Route53 specific parameters in this template.
+
+### GoDaddy
+| Parameter | Description|
+| --- | --- |
+| APIKey | This is the API Key retrieved from GoDaddy |
+| APISecret | This is the matching API Secret retrieved from GoDaddy |
+
+### Google
+| Parameter | Description|
+| --- | --- |
+| APIKey | This is the **subdomain** API Key retrieved from Google |
+| APISecret | This is the matching **subdomain** API Secret retrieved from Google |
+| GoogleAPIKey | This is the **domain** API Key retrieved from Google |
+| GoogleAPISecret | This is the matching **domain** API Secret retrieved from Google |
+
+### NameCheap
+| Parameter | Description|
+| --- | --- |
+| APIKey | This is the domain name you purchased from NameCheap. It is the same as the value you entered for FullyQualifiedDomainName |
+| APISecret | This is the API Secret retrieved from NameCheap |
