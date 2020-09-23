@@ -92,4 +92,4 @@ You must have manually created the records first before continuing with this sec
 ![DDNS Password Namecheap](https://i.imgur.com/QqpMLQx.png)
 4. Continue to the [CloudFormation](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment) Instructions. 
 
-[Back to Top](# On This Page)
+[Back to Top](#On-This-Page)
