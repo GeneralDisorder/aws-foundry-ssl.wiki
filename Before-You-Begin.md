@@ -12,7 +12,7 @@ If you don't currently own a domain, my top recommendation is GoDaddy and Amazon
 
 # Generating Your API Key & Secret
 ## Amazon (Route53)
-Route53 does not require an API Key or Secret. The template will take care of this, you can continue to the AWS Instructions
+Route53 does not require an API Key or Secret. The template will take care of this, you can continue to the CloudFormation Instructions
 
 ## GoDaddy
 1. Log in to GoDaddy if you haven't already.
