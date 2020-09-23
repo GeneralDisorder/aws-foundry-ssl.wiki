@@ -57,7 +57,7 @@ Note: You do not need to "create an email address that matches your domain"
 ## Patreon
 1. Go to your patreon page and grab the link for the Linux version of foundry. <br /> It should look like this:
 `https://foundryvtt.s3-us-west-2.amazonaws.com/releases/[AccessKey]/FoundryVirtualTabletop-linuxx64.zip`
-2. Copy and paste this into a text file for easy reference later..
+2. Copy and paste this into a text file for easy reference later.
 
 ## Foundry Website to Google Drive
 1. Download the Linux installation zip from https://foundryvtt.com/
