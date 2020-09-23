@@ -3,7 +3,7 @@
   * [Google](#google)
   * [NameCheap](#namecheap)
 - [Generating Your API Key & Secret](#generating-your-api-key-&-secret)
-  * [Amazon (Route53)](#amazon--route53-)
+  * [Amazon (Route53)](#amazon-route53)
   * [GoDaddy](#godaddy)
   * [Google](#google-1)
   * [NameCheap](#namecheap-1)
@@ -91,3 +91,5 @@ You must have manually created the records first before continuing with this sec
 3. Copy the "Dynamic DNS Password" somewhere safe, and do not share the key with anyone. <br />
 ![DDNS Password Namecheap](https://i.imgur.com/QqpMLQx.png)
 4. Continue to the [CloudFormation](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment) Instructions. 
+
+[Back to Top](# On This Page)
