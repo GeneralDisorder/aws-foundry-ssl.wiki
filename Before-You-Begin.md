@@ -8,4 +8,27 @@ You will need a few things handy to setup the AWS instance. I have additional in
  
 I have provided support for 4 domain registrars at this time: Amazon, GoDaddy, NameCheap, and Google. 
 
-If you don't currently own a domain, my top recommendation is GoDaddy and Amazon (Route53) strictly for ease of purchase and setup. Please note, NameCheap and Google will require **extra manual setup steps** since their API's do not currently offer the tools needed for complete automation. 
+If you don't currently own a domain, my top recommendation is Amazon (Route53) followed by GoDaddy strictly for ease of purchase and setup. Please note, NameCheap and Google will require **extra manual setup steps** since their API's do not currently offer the tools needed for complete automation. 
+
+## Amazon (Route53)
+**Things to Note**
+- Route53 charges a continuous cost for hosting on their site
+- https://aws.amazon.com/route53/pricing/
+
+**Instructions**
+1. Login to [AWS](https://aws.amazon.com). Sign up for an account if you don't already have one.
+2. From the AWS Management Console, search "Route 53" and select Route 53 from the results.
+3. On the left-hand side, locate and click "Registered domains".
+4. Click the the blue button "Register Domain".
+5. Search for the domain you would like to purchase. <br />
+Note: when searching for your domain, notice that you can change the top level domain (e.g. .com .org .ca) using the dropdown on the right of the search box.
+6. When you have found an available domain name, click "Add to Cart" 
+7. Click Continue and fill out your contact details for the domain registration
+8. Read and accept the ToS and finish up the purchase
+
+## GoDaddy
+1. Visit https://godaddy.com
+
+## Google
+
+## NameCheap
