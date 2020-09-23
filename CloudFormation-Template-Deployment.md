@@ -24,8 +24,8 @@ Based on where you purchased your domain, download the template here.
 ## SSL Configuration Parameters
 | Parameter | Description|
 | --- | --- |
-| FullyQualifiedDomainName | This is the domain which you purchased from the domain registrar. Do not add https:// or www to this field. |
-| SubdomainName   | This will determine the URL you type into the browser to access Foundry. This is NOT the full subdomain. Do not append the FullyQualifiedDomainName value to this field.| 
+| FullyQualifiedDomainName | This is the domain which you purchased from the domain registrar. Do not add https:// or www to this field. <br /> For example, if you purchased the domain **example.com**, just enter **example.com** |
+| SubdomainName   | This will determine the URL you type into the browser to access Foundry. This is NOT the full subdomain. Do not append the FullyQualifiedDomainName value to this field. <br />For example, if you would like the URL of the final link to be **foundry.example.com**, just enter **foundry**| 
 | DomainRegistrar | Choose the domain registrar from which you purchased your domain from |
 | WebServerBool | This determines whether or not the script configures your domain to point to the ec2 instance<br />**True**: You are starting from scratch and do not have any configurations in your domain registrar's DNS settings <br />**False**: You have an existing domain which is pointing to another IP address |
 
