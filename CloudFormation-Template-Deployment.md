@@ -19,7 +19,14 @@ In this section we will deploy the Foundry server in its entirety.
 4. On the next page use the options “Template is ready” and “Upload a template file”, <br />
 ![Stack Resources](https://i.imgur.com/dydd1vE.jpg)
 5. Choose the template file to upload then click “Next”.
-6. Fill in all the parameters for the stack details. Most of them have fairly detailed descriptions already, but I have provided clarification on some of the options below.
+6. Fill in all the parameters for the stack details. Most of them have fairly detailed descriptions already, but I have provided clarification on some of the options in the **[Parameter Definitions](#parameter-definitions)** section below.
+7. Click “Next”
+8. Click “Next” again.
+9. Scroll to the bottom of the page and check the box next to “I acknowledge that..”, then click “Create
+Stack”.
+10. Click the little refresh arrow like a madman and pray there are no failures.
+11. The server runs through a script, then does a reboot so give the deployment script a bit of time to run
+before proceeding. Wait at least 5-10 minutes past when the CloudFormation deployment finishes.
 
 
 # Parameter Definitions
@@ -56,7 +63,7 @@ There are no Route53 specific parameters in this template.
 ### Google
 | Parameter | Description|
 | --- | --- |
-| APIKey | This is the **subdomain** API Key retrieved from Google <br /> For example, this would be the Username for foundry.example.com|
+| APIKey | This is the **subdomain** Username retrieved from Google <br /> For example, this would be the Username for foundry.example.com|
 | APISecret | This is the matching **subdomain** Password retrieved from Google <br /> For example, this would be the Password for foundry.example.com|
 | GoogleAPIKey | This is the **domain** Username retrieved from Google <br /> For example, this would be the Username for example.com |
 | GoogleAPISecret | This is the matching **domain** API Secret retrieved from Google <br /> For example, this would be the Password for example.com|
