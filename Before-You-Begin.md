@@ -1,5 +1,5 @@
 # Setup Prerequisites
-You will need a few things handy to setup the AWS instance.
+You will need a few things handy to setup the AWS instance. I have additional information on some of the items below.
 - Domain Registrar Credentials
 - AWS Account
 - Purchased Domain
