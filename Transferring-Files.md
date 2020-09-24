@@ -1,15 +1,20 @@
 ### On This Page
 - [EC2 Instance IP](#ec2-instance-ip)
 - [SFTP Client Setup](#sftp-client-setup)
-  * [WinSCP](#winscp)
+- [WinSCP](#winscp)
   * [Installation](#installation)
   * [Setup](#setup)
     + [(.pem) Key Pair Only](#-pem--key-pair-only)
     + [(.ppk) Key Pair](#-ppk--key-pair)
   * [Connecting](#connecting)
-  * [FileZilla](#filezilla)
+- [CyberDuck](#cyberduck)
+  * [Windows](#windows)
+    + [Download and Install](#download-and-install)
+    + [Connecting](#connecting-1)
+    + [Transferring Files](#transferring-files)
+  * [Mac](#mac)
 
-If you would like to transfer files between the foundry server and your computer, you will want to set up WinSCP or FileZilla. This provides an interface for file transfer without having to use command line.
+If you would like to transfer files between the foundry server and your computer, you will want to set up WinSCP or CyberDuck. This provides an interface for file transfer without having to use command line.
 
 # EC2 Instance IP
 First, you will need to have your EC2 instance's IP handy. If you are using EIP, you will only have to do this once for the initial setup. If not, each time you would like to move files, you will have to get this value again.
@@ -19,7 +24,10 @@ First, you will need to have your EC2 instance's IP handy. If you are using EIP,
 4. You should see a Running instance with the name “ FoundryServer”. To the right of this name you will find a column titled “Public IPv4 address”. Copy this value.
 
 # SFTP Client Setup
-I have provided instructions for both WinSCP and Filezilla. Either one will work. If you are new to SFTP programs, I recommend WinSCP for its user-friendly interface.
+I have provided instructions for WinSCP and CyberDuck. If you're on Windows, either one will work (my personal preference is WinSCP). For mac users, CyberDuck is available for you to use. 
+
+### **I emphatically suggest you do not use FileZilla**
+The FileZilla installer has been reported to contain malware (and as far as I know, still does). I will not be providing instructions on how to install and use this program for this reason.
 
 # WinSCP
 ## Installation
@@ -78,5 +86,45 @@ Password: Optional password from the private key generated from PuTTY Key Genera
 4. Enter your passphrase if you chose one.
 5. We're in! On the left, you will see your personal files from your computer. The right side will have the server's files.
 
+## Transferring Files
+WinSCP will automatically put you in the directory `/home/ec2-user/` which is empty. 
+1. In the right address bar where it says `/home/ec2-user`, double click to open a directory
+2. Enter `/foundrydata/Data/` to access the location where the data files are kept
+3. Transfer away!
 
-# FileZilla
+# CyberDuck
+CyberDuck supports both Windows and Mac. It is free to use but may prompt you for donations. Purchasing from the Windows/Mac App store will disable the donation prompts. Help out the developers if you're so inclined!... or if you just can't stand popups
+## Windows
+
+### Download and Install
+1. Visit https://cyberduck.io/download/
+2. Download the Cyberduck for Windows Installer
+3. Run the installer and click **install**
+4. Launch CyberDuck when finished
+
+### Connecting
+1. Click **Open Connection** <br />
+![Open Connection](https://i.imgur.com/rt8ENAW.jpg)
+2. Enter the following in the fields <br />
+```
+Dropdown: SFTP (SSH File Transfer Protocol)
+Server: Enter the EC2 Instance IP
+Port: 22
+Username: ec2-user
+Password: Leave this blank unless you have manually set a password for your key.
+``` 
+3. For SSH Private Key, locate and open the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) you generated from AWS and used during setup <br />
+![Settings](https://i.imgur.com/iAcr0oY.jpg)
+4. Click **Allow**
+5. You should be connected at this point!
+
+### Transferring Files
+CyberDuck will automatically put you in the directory `/home/ec2-user/` which is empty. 
+1. In the address dropdown, click `/` to move to the root directory <br />
+![rootdir](https://i.imgur.com/2erOyWQ.jpg)
+2. Foundry files exist in the file path `/foundrydata/Data`, locate and navigate to the folder.
+3. Transfer away!
+
+
+## Mac
+Unfortunately, I only have Windows and can't provide mac specific instructions <span style="font-size: 10px;">~~you're on your own suckers~~</span> ...ahem. Jokes aside, the setup process seems fairly similar to Windows. If you put in the same values when connecting, you should be golden.
