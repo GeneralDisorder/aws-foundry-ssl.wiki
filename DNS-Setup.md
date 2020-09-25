@@ -34,7 +34,7 @@ If you are already hosting content on your domain, you can skip this step.<br />
 
 ## NameCheap
 1. Login to NameCheap if you haven't already
-2. From the Account drop menu in the top right, click "Domain List" <br />
+2. From the Account drop menu in the top right, click "Dashboard" <br />
 ![Account](https://i.imgur.com/efBCqlI.png)
 3. Click the house icon for your domain and choose "Advanced DNS"
 ![DNS](https://i.imgur.com/eo1yUCZ.png)

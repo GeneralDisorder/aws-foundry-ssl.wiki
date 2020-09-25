@@ -1,9 +1,11 @@
 # Automated AWS Foundry VTT Deployment with SSL Encryption
 
 ## Introduction  
-This template will deploy Foundry VTT in AWS with SSL Encryption and is intended for novice users. This setup uses nginx and lets encrypt as is recommended by this guide https://foundryvtt.com/article/nginx/. I have included dynamic DNS in this build, a [Dedicated Public IP](#Dedicated-Public-IP) is not required for this build.
+This template will deploy Foundry VTT in AWS with SSL Encryption and is intended for novice users. This setup uses nginx and lets encrypt as is recommended by this guide https://foundryvtt.com/article/nginx/. I have included dynamic DNS in this build, therefore, a [Dedicated Public IP](#Dedicated-Public-IP) is not required for this build.
 
 The scripts used for installation are pulled from this repository. If you'd like to customize your build, we encourage you to fork the repository and make sure to change the `git clone` command in the AWS template.
+
+**I cannot stress enough how important it is that you carefully read the instructions in this wiki.** While this template automates lots of items, it is heavily reliant on having the correct information to begin with. Don't be daunted by how long the instructions look! Everything is quadrupled since I have instructions for four different domain registrars :smile:
 
 ## Cost
 ### AWS
@@ -12,7 +14,7 @@ If you leave all the base configurations at default, they will be free tier comp
 Note: Use this at your own discretion and please educate yourself on AWS pricing. Free tier expires after a year of use, and your usage may end up breaking Free tier requirements. **Costs can really add up**.
 
 ### Domain Registrar
-You will have to purchase a domain name from one of four supported domain registrars. While different domain registrars offer varying cost, there may be more steps involved for specific domain registrars. I have included additional information on this in the [instructions](#Instructions).
+You will have to purchase a domain name from one of four supported domain registrars. While different domain registrars offer varying cost, there may be more steps involved for specific domain registrars. I have included additional information on this in the [Domain Purchase](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#purchasing-your-domain) Instructions.
 
 
 ## Optional extras:
@@ -41,4 +43,4 @@ The template uses a vanilla Amazon Linux 2 AMI.
 
 Snapshots occur everyday at 12 PM UTC if Daily was selected, and every Monday at 12PM UTC if weekly was selected.
 
-By default port 22 is only unblocked for other instances in the same VPC. If you want to SSH into it from your home PC you will need to modify the security group yourself, either manually or via CFN. I left it this way to stop people who don’t really know what they are doing from shooting themself in the foot.
+By default port 22 is only unblocked for other instances in the same VPC. If you want to SSH into it or transfer files from your home PC, you will need to modify the security group yourself, either manually or via CFN. I provide instructions for this in the [Transferring Files](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files) section.

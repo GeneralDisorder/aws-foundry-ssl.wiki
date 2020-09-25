@@ -15,18 +15,18 @@ In this section we will deploy the Foundry server in its entirety.
 1. If you haven’t already, log in to AWS.
 2. From the AWS homepage, search “CloudFormation” and then select the result. <br />
 ![Cloud Formation](https://i.imgur.com/tVXqqZ5.jpg)
-3. From the CloudFormation dashboard locate the “Create Stack” button. Click it and then select “With new resources (standard)”.
-4. On the next page use the options “Template is ready” and “Upload a template file”, <br />
+3. From the CloudFormation dashboard locate the “Create Stack” button. Click it and select “With new resources (standard)”. <br />
 ![Stack Resources](https://i.imgur.com/dydd1vE.jpg)
+4. On the next page use the options “Template is ready” and “Upload a template file”
 5. Choose the template file to upload then click “Next”.
 6. Fill in all the parameters for the stack details. Most of them have fairly detailed descriptions already, but I have provided clarification on some of the options in the **[Parameter Definitions](#parameter-definitions)** section below.
 7. Click “Next”
 8. Click “Next” again.
-9. Scroll to the bottom of the page and check the box next to “I acknowledge that..”, then click “Create
-Stack”.
+9. Scroll to the bottom of the page and check the box next to “I acknowledge that..”, then click “Create Stack”.
 10. Click the little refresh arrow like a madman and pray there are no failures.
 11. The server runs through a script, then does a reboot so give the deployment script a bit of time to run
 before proceeding. Wait at least 5-10 minutes past when the CloudFormation deployment finishes.
+12. Continue to [Accessing Foundry](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry)
 
 
 # Parameter Definitions
@@ -73,3 +73,5 @@ There are no Route53 specific parameters in this template.
 | --- | --- |
 | APIKey | This is the domain name you purchased from NameCheap. It is the same as the value you entered for FullyQualifiedDomainName |
 | APISecret | This is the API Secret retrieved from NameCheap |
+
+[Back to Top](#On-This-Page)
