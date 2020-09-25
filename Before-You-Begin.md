@@ -20,7 +20,7 @@ Alternatively, if I purchased the domain **example.com** specifically to host fo
 
 
 # Foundry Download Link
-This template requires a download link for foundry. During setup, it will use this link to download and setup foundry in the website. If you are using a patreon link, follow the [Patreon](#patreon) section. If you are downloading directly from foundry, follow the [Foundry Website to Google Drive](#foundry-website-to-google-drive) section.
+This template requires a download link for foundry. During setup, it will use this link to download and setup foundry on the server. If you are using a patreon link, follow the [Patreon](#patreon) section. If you are downloading directly from foundry, follow the [Foundry Website to Google Drive](#foundry-website-to-google-drive) section.
 
 ## Patreon
 1. Go to your patreon page and grab the link for the Linux version of foundry. <br /> It should look like this:
