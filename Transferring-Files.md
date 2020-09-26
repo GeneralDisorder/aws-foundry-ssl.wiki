@@ -25,7 +25,7 @@ Before you connect to the server, you will need to open up port 22 in the EC2 Se
 
 **Instructions**
 1. Login to AWS
-2. Navigate to the EC2 dashboard by searching **EC2** in the "Services" dropdown.
+2. Navigate to the EC2 dashboard by searching **EC2** in the **Services** dropdown.
 3. On the left-hand side click **Instances**.
 4. You should see a Running instance with the name **FoundryServer**. Select the instance.
 5. At the bottom of the screen, you will see instance details, click **Security**.
@@ -45,9 +45,9 @@ Before you connect to the server, you will need to open up port 22 in the EC2 Se
 # EC2 Instance IP
 First, you will need to have your EC2 instance's IP handy. If you have a [**Dedicated IP**](https://github.com/cat-box/aws-foundry-ssl/wiki#dedicated-public-ip), you will only have to do this once for the initial setup. If not, each time you reboot the instance, you will have to get this value again.
 1. Login to AWS.
-2. Navigate to the EC2 dashboard by searching “EC2” in the “Services” dropdown.
-3. On the left-hand side click “Instances”.
-4. You should see a Running instance with the name “ FoundryServer”. To the right of this name you will find a column titled “Public IPv4 address”. Copy this value.
+2. Navigate to the EC2 dashboard by searching **EC2** in the **Services** dropdown.
+3. On the left-hand side click **Instances**.
+4. You should see a Running instance with the name **FoundryServer**. To the right of this name you will find a column titled **Public IPv4 address**. Copy this value.
 
 # SFTP Client Setup
 I have provided instructions for WinSCP and CyberDuck. If you're on Windows, either one will work (my personal preference is WinSCP). For mac users, CyberDuck is available for you to use. 
