@@ -8,10 +8,26 @@
   * [Google](#google-1)
   * [NameCheap](#namecheap-1)
 
-## If Amazon (Route53) is your domain registrar, you can skip this page and continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions page.
-
 # Changing Record Sets
 If you are using Google or NameCheap, you will need to manually add records to your DNS before generating your API Key & Secret. These are the manual steps which I referenced earlier. If you are using GoDaddy, move on to [Generating Your API Key & Secret](#godaddy)
+
+## If Amazon (Route53) is your domain registrar, please note the following and continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions page.
+If find yourself recreating your server, Route 53 sometimes will not properly tear down your DNS records when you delete the stack. Here is how to manually delete the records. 
+
+1. Login to AWS.
+2. Navigate to the Route 53 dashboard by searching **Route 53** in the **Services** dropdown.
+3. On the left-hand side click **Hosted zones**.
+4. You should see an entry with your domain name (e.g. example.com). Click the highlighted blue text of your domain name.
+5. Depending on whether or not you want a webserver, you will want to delete different records (rows).<br />
+DO NOT delete the ones labeled where **Type** is **NS** or **SOA**
+
+    **If you have pre-existing content on your domain:** <br />
+    Locate the **Record Name** column and only delete the row with your subdomain (e.g. foundry.example.com). This will be an **A** record under the **Type** column.
+
+    **If you used the template to create a website on your domain:** <br />
+    1. Locate the **Record Name** column and look for a row with your domain (e.g. example.com). There should be more than one. Only delete the one where **Type** is **A**.
+    2. Locate the **Record Name** column and look for a row with  your subdomain (e.g. foundry.example.com). This will also be labelled as **A** under the **Type** column.
+
 
 ## Google
 1. Login to Google if you haven't already
