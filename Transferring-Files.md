@@ -156,3 +156,5 @@ CyberDuck will automatically put you in the directory `/home/ec2-user/` which is
 
 ## Mac
 Unfortunately, I only have Windows and can't provide mac specific instructions <span>~~you're on your own suckers~~</span> ...ahem. Jokes aside, the setup process should be fairly similar to Windows. If you put in the same values when connecting, you should be golden.
+
+[Back to Top](#On-This-Page)
