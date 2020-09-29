@@ -5,7 +5,7 @@ This template will deploy Foundry VTT in AWS with SSL Encryption and is intended
 
 The scripts used for installation are pulled from this repository. If you'd like to customize your build, we encourage you to fork the repository and make sure to change the `git clone` command in the AWS template.
 
-**I cannot stress enough how important it is that you carefully read the instructions in this wiki.** While this template automates lots of items, it is heavily reliant on having the correct information to begin with. Don't be daunted by how long the instructions look! Everything is quadrupled since I have instructions for four different domain registrars :smile:
+**I cannot stress enough how important it is that you carefully read the instructions in this wiki. Do not skip ahead unless explicitly told to do so in the instructions**. While this template automates lots of items, it is heavily reliant on having the correct information to begin with. Don't be daunted by how long the instructions look! Everything is quadrupled since I have instructions for four different domain registrars :smile:
 
 ## Cost
 ### AWS
