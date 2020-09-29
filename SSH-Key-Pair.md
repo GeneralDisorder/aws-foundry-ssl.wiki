@@ -9,3 +9,5 @@ The only manual step on the AWS side will be creating an SSH keypair. If you alr
 5. Select pem or ppk <br />
 If you don’t know what these are, choose pem as it can always be converted to ppk later very easily.
 6. The keypair file should automatically download. Keep this file safe, and do not share it to anyone.
+
+Continue on to the [CloudFormation](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment) Instructions.
