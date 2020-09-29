@@ -57,3 +57,5 @@ There are really only a few scenarios where certificates would have failed to ge
     **[Google Chrome]**:  On the left side of the address bar, click the lock icon and then "Site settings". Change Camera and Microphone to Allow. Refresh the webpage.
 
     **[Firefox]**: On the left side of the address bar, click the lock icon and then the `>` arrow. Click "More Information." Click the "Permissions" tab and scroll to the bottom of the list. Locate "Use the Camera" and "Use the Microphone" and uncheck "Use Default" for both. Select the "Allow" bubble for both settings. Refresh the webpage.
+
+[Back to Top](#On-This-Page)
