@@ -76,6 +76,8 @@ You can leave the values at 0.0.0.0 <br />
 5. Keep this page open and move to [API Key & Secret Instructions](#namecheap-1) below.
 
 # Generating Your API Key & Secret
+If at any point you change your API Key and Secret **after** deploying the server. Your server will no longer work as intended. This API Key and Secret allows AWS to communicate with your domain registrar to update its DNS settings automatically. **DO NOT TOUCH THESE AFTER DEPLOYMENT**.
+
 ## Amazon (Route53)
 Route53 does not require an API Key or Secret. The template will take care of this, you can continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions
 
