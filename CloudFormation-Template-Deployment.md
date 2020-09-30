@@ -9,7 +9,7 @@
     + [NameCheap](#namecheap)
 
 # Deployment
-## Download the CloudFormation template from this [Google Drive Folder]()
+## Download the CloudFormation template from this [Dropbox Folder](https://www.dropbox.com/sh/44esggaapl5mx81/AACBQvcIw99Nor1e8GIYYkKBa?dl=0)
 In this section we will deploy the Foundry server in its entirety. 
 
 1. If you haven’t already, log in to AWS.
