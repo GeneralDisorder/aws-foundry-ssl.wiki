@@ -1,5 +1,6 @@
 - ### [Home](https://github.com/cat-box/aws-foundry-ssl/wiki)
 - ### [Before You Begin](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin)
+  * [Webserver or No?](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#webserver-or-no)
   * [Foundry Download Link](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#foundry-download-link)
   * [Domain Purchase](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#purchasing-your-domain)
   * [AWS Account](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#creating-an-aws-account)
