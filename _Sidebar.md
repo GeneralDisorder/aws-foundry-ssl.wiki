@@ -12,6 +12,7 @@
   * [Deployment](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#deployment)
   * [Parameter Definitions](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#parameter-definitions)
 - ### [Transferring Files](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files)
+  * [Opening Port 22](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files#opening-port-22)
   * [WinSCP](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files#winscp)
   * [CyberDuck](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files#CyberDuck)
 - ### [Accessing Foundry](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry)
