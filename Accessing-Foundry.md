@@ -42,7 +42,7 @@ Browsers sometimes cache information to load previously visited websites faster.
 - Include `https://` into the address (e.g. https://foundry.example.com)
 - Access the site from a different device
 
-It is possible that an error was made when inputting parameters into the template. We can narrow down some of the possibilities. Grab the IP address of the server and enter it into the address bar in the following format (without the square brackets): `[IP Address]:30000`
+It is possible that an error was made when inputting parameters into the template. We can narrow down some of the possibilities. [Grab the IP address](https://github.com/cat-box/aws-foundry-ssl/wiki/Transferring-Files#ec2-instance-ip) of the server and enter it into the address bar in the following format (without the square brackets): `[IP Address]:30000`
 
 ### The IP address worked...
 
