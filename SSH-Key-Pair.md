@@ -1,3 +1,17 @@
+## Changing Regions
+1. Log in to AWS, and in the top right-hand corner of the home page you should see a location. <br />
+![Regions](https://i.imgur.com/D5ybA4L.jpg)
+2. Click the dropdown. There are currently only 6 regions supported with this deployment so you need to select one of the following values
+   - US East (N. Virginia) us-east-1
+   - US East (Ohio) us-east-2
+   - US West (Oregon) us-west-2
+   - Europe (Ireland) eu-west-1
+   - Europe (Frankfurt) eu-central-1
+   - South America (São Paulo) sa-east-1
+   - Asia Pacific (Sydney) ap-southeast-2
+3. Pick whichever you are closest to, but even if you are not super close to any of these regions it should still run perfectly fine. If there is demand for a specific region I can always add it later.
+
+## Creating Key Pairs
 The only manual step on the AWS side will be creating an SSH keypair. If you already have a keypair created you can skip to the [CloudFormation](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment) Instructions.
 1. Login to AWS
 2. From the AWS Management Console, search and select “EC2” from the “AWS Services” dropdown. <br />
