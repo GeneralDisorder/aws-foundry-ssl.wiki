@@ -18,7 +18,11 @@ Lets go through a checklist to make sure you're fully set up. If you run into an
 ![SSL Encrypted](https://i.imgur.com/sGnfRK4.jpg)
 - [ ] You are able to use your webcam and microphone in foundry.
 
+If you checked everything off, then that's it from me! You're all set to go 🥳
+
 # Troubleshooting
+So... despite all my testing, your server doesn't work. Before you create an issue, take a gander through the troubleshooting section. I've tried to help you narrow down what to look for if a specific component isn't working.
+
 - [Deployed Template Parameters](#deployed-template-parameters)
 - [I can't access my domain or subdomain](#i-cant-access-my-domain-or-subdomain)
 - [I don't see a lock](#i-dont-see-a-lock)
@@ -42,8 +46,10 @@ It is possible that an error was made when inputting parameters into the templat
 
 ### The IP address worked...
 
-- **[Google/NameCheap]**: Double check that you have set up your record set correctly and written the **exact same** subdomain and domain name (if you created a webserver) values into the template [parameters](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#parameter-definitions)
-- **Have you recently changed/deleted your API Key and Secret from the domain registrar?** If so, the server uses the API key and secret to update your domain registrar with its new IP. Since it can no longer do so, you have two options to fix the issue. Recreate the server, or SSH into the server, and as root user, edit the `/foundryssl/variables.sh` file.
+- **[Google/NameCheap]**: Double check that you have set up your record set correctly and written the **exact same** subdomain and domain name (if you created a webserver) values into the template [parameters](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#parameter-definitions) ([deployed template parameters](#deployed-template-parameters))
+- **Have you recently changed/deleted your API Key and Secret from the domain registrar?** If so, the server uses the API key and secret to update your domain registrar with its new IP. Since it can no longer do so, you have two options to fix the issue. 
+    1. Recreate the server. **If you did not make snapshots, you will lose all foundry data**
+    2. SSH into the server, and as root user, edit the `/foundryssl/variables.sh` file. You will need to update the appropriate API key & secret values. Refer to the [parameter definitions](https://github.com/cat-box/aws-foundry-ssl/wiki/CloudFormation-Template-Deployment#parameter-definitions) section for more info.
 - **Does your DNS record's IP value match the instance's IP?** <br />
 If not, you may have incorrectly entered your API Key and Secret values. Keep in mind that API Key and Secrets are matching pairs.
 
