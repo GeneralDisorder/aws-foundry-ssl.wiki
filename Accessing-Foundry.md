@@ -1,6 +1,7 @@
 ### On This Page
 - [Congratulations!](#congratulations-)
 - [Troubleshooting](#troubleshooting)
+  * [Deployed Template Parameters](#deployed-template-parameters)
   * [I can't access my domain or subdomain](#i-cant-access-my-domain-or-subdomain)
   * [I don't see a lock](#i-dont-see-a-lock)
   * [I can't use my camera or microphone](#i-cant-use-my-camera-or-microphone)
@@ -18,6 +19,18 @@ Lets go through a checklist to make sure you're fully set up. If you run into an
 - [ ] You are able to use your webcam and microphone in foundry.
 
 # Troubleshooting
+- [Deployed Template Parameters](#deployed-template-parameters)
+- [I can't access my domain or subdomain](#i-cant-access-my-domain-or-subdomain)
+- [I don't see a lock](#i-dont-see-a-lock)
+- [I can't use my camera or microphone](#i-cant-use-my-camera-or-microphone)
+
+## Deployed Template Parameters
+You can review the values you input into the CloudFormation template.
+1. Login to AWS
+2. Navigate to the CloudFormation dashboard by searching CloudFormation in the Services dropdown.
+3. You should see your foundry stack listed, click into the stack name for your deployment.
+4. Click **Parameters**. You should now see the values you input during creation.
+
 ## I can't access my domain or subdomain
 Browsers sometimes cache information to load previously visited websites faster. After creating the website, your browser may not be aware that you've updated the site. 
 
@@ -36,7 +49,7 @@ If not, you may have incorrectly entered your API Key and Secret values. Keep in
 
 ### The IP address didn't work...
 
-- Review the download link you provided for "FoundryDownloadLink" in the template. If you're using Google Drive, double check that the file settings are [approriately applied](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#foundry-website-to-google-drive).
+- Review the download link you provided for "FoundryDownloadLink" in the template. If you're using Google Drive, double check that the file settings are approriately applied with the [**correct permissions**](https://github.com/cat-box/aws-foundry-ssl/wiki/Before-You-Begin#foundry-website-to-google-drive).
 - :eyes: How long did you wait? Initial setup can take longer than you'd expect. There are a good number of scripts the server has to run through and apply. Give the server a little extra time... go grab a snack!
 
 ## I don't see a lock
@@ -45,7 +58,9 @@ There are really only a few scenarios where certificates would have failed to ge
     > [Renewals] are subject to a Duplicate Certificate limit of 5 per week... Exceeding the Duplicate Certificate limit is reported with the error message too many certificates already issued for exact set of domains...
     Revoking certificates does not reset rate limits, because the resources used to issue those certificates have already been consumed.
 
-    **What now???** There's nothing you can do but wait the week out. The [Google Transparency Report](https://transparencyreport.google.com/https/certificates?hl=en) or [crt.sh](https://crt.sh) shows all issued certificates for your domain. The week long timer resets from when you made your first request of the week.
+    **What now???** Well, you have two options.
+    1. Wait the week out. The [Google Transparency Report](https://transparencyreport.google.com/https/certificates?hl=en) or [crt.sh](https://crt.sh) shows all issued certificates for your domain. The week long timer resets from when you made your first request of the week.
+    2. Settle for a different subdomain name. The limit applies on ***sets*** of domain certifications. So if you change your subdomain name, it will count as a unique set. <br />**Note**: If you are also creating a webserver, you will likely have also maxed out the domain requests. In this case, you will have to wait a week since this template requests certificates separately for the subdomain and domain.
 
 - Letsencrypt also will not create a certificate if the server is not properly connected to the domain registrar. If you can't access the domain and/or subdomain, take a look at the section above first.
 
