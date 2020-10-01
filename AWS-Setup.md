@@ -1,7 +1,7 @@
 ## Changing Regions
 1. Log in to AWS, and in the top right-hand corner of the home page you should see a location. <br />
 ![Regions](https://i.imgur.com/D5ybA4L.jpg)
-2. Click the dropdown. There are currently only 6 regions supported with this deployment so you need to select one of the following values
+2. Click the dropdown. There are currently only 7 regions supported with this deployment so you need to select one of the following values
    - US East (N. Virginia) us-east-1
    - US East (Ohio) us-east-2
    - US West (Oregon) us-west-2
