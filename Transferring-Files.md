@@ -56,10 +56,10 @@ I have provided instructions for WinSCP and CyberDuck. If you're on Windows, eit
 The FileZilla installer has been reported to contain malware (and as far as I know, still does). I will not be providing instructions on how to install and use this program for this reason.
 
 # WinSCP
-## Installation
-1. Download the [WinSCP Installer](https://winscp.net/eng/download.php)
-2. Run the Installer and leave everything on default
-3. Launch WinSCP when finished
+## Installation.
+1. Download the [WinSCP Installer](https://winscp.net/eng/download.php).
+2. Run the Installer and leave everything on default.
+3. Launch WinSCP when finished.
 
 ## Setup
 1. Click **Advanced...** <br />
