@@ -102,7 +102,7 @@ You must have manually created the records first before continuing with this sec
 2. Expand the records to show the username and password for the Dynamic DNS records you created.
 ![Expanded DNS Records](https://i.imgur.com/4jLZ312.png)
 3. Copy the Username and Password somewhere safe, and do not share these keys with anyone.
-4. Continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions. 
+4. Continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/aws-setup) Instructions. 
 
 ## NameCheap
 1. Navigate to the Dynamic DNS management console
