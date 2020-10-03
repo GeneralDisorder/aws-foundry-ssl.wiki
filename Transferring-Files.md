@@ -76,7 +76,7 @@ If you saved your AWS Key Pair in .ppk format, you can skip to the [next section
 ![Load Keys](https://i.imgur.com/egF5QC7.jpg)
 4. In the bottom right corner, change to **All Files (\*.\*)** <br />
 ![All Files (\*.\*)](https://i.imgur.com/rd6BIOd.jpg)
-5. Open the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) you generated from AWS and used during setup
+5. Open the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup#creating-key-pairs) you generated from AWS and used during setup
 6. If it successfully imported the key, click **OK** <br />
 ![Success Message](https://i.imgur.com/rMKlvWf.jpg)
 7. (Optional) Enter a passphrase for the key
@@ -86,7 +86,7 @@ If you chose not to enter a passphrase, WinSCP will give a warning. Click **Yes*
 10. You now have a .ppk key pair! Close PuTTY Key Generator and return to WinSCP. 
 
 ### Setup (continued)
-1. If there isn't already a path set, click the ellipses (**...**) to open the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) you generated from AWS and used during setup
+1. If there isn't already a path set, click the ellipses (**...**) to open the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup#creating-key-pairs) you generated from AWS and used during setup
 You'll notice that there's a path to the newly generated key now. If at any point in the future you move the key, make sure you update its location in WinSCP as well. <br />
 ![Key Path](https://i.imgur.com/lpoPNYW.jpg)
 2. Click **OK**

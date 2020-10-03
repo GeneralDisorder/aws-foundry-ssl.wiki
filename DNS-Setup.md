@@ -1,6 +1,6 @@
 ### On This Page
 - [Changing Record Sets](#changing-record-sets)
-  * [Amazon (Route 53)](#if-amazon-route-53-is-your-domain-registrar-please-note-the-following-and-continue-to-the-ssh-key-pair-instructions-page)
+  * [Amazon (Route 53)](#if-amazon-route-53-is-your-domain-registrar-please-note-the-following-and-continue-to-the-aws-setup-instructions-page)
   * [Google](#google)
   * [NameCheap](#namecheap)
 - [Generating Your API Key & Secret](#generating-your-api-key--secret)
@@ -13,7 +13,7 @@
 # Changing Record Sets
 If you are using Google or NameCheap, you will need to manually add records to your DNS before generating your API Key & Secret. These are the manual steps which I referenced earlier. If you are using GoDaddy, move on to [Generating Your API Key & Secret](#godaddy)
 
-## If Amazon (Route 53) is your domain registrar, please note the following and continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions page.
+## If Amazon (Route 53) is your domain registrar, please note the following and continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions page.
 If find yourself recreating your server, Route 53 sometimes will not properly tear down your DNS records when you delete the stack. Here is how to manually delete the records. If you're creating the server for the first time, move on to the SSH Key Pair Instructions.
 
 1. Login to AWS.
@@ -79,7 +79,7 @@ You can leave the values at 0.0.0.0 <br />
 If at any point you change your API Key and Secret **after** deploying the server. Your server will no longer work as intended. This API Key and Secret allows AWS to communicate with your domain registrar to update its DNS settings automatically. **DO NOT TOUCH THESE AFTER DEPLOYMENT**.
 
 ## Amazon (Route53)
-Route53 does not require an API Key or Secret. The template will take care of this, you can continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions
+Route53 does not require an API Key or Secret. The template will take care of this, you can continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions
 
 ## GoDaddy
 1. Log in to GoDaddy if you haven't already.
@@ -93,7 +93,7 @@ ote is intended for testing environments and API calls WILL NOT WORK if you choo
 6. Click Next.  
 7. Copy the API key and secret somewhere safe, and do not share these keys with anyone.  <br /> 
 **Note:** you will not be able to retrieve the secret again from GoDaddy once you close the page.
-8. Continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions.  
+8. Continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions.  
 
 ## Google
 You must have manually created the records first before continuing with this section.
@@ -102,13 +102,13 @@ You must have manually created the records first before continuing with this sec
 2. Expand the records to show the username and password for the Dynamic DNS records you created.
 ![Expanded DNS Records](https://i.imgur.com/4jLZ312.png)
 3. Copy the Username and Password somewhere safe, and do not share these keys with anyone.
-4. Continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions. 
+4. Continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions. 
 
 ## NameCheap
 1. Navigate to the Dynamic DNS management console
 2. Scroll down to Dynamic DNS
 3. Copy the "Dynamic DNS Password" somewhere safe, and do not share the key with anyone. <br />
 ![DDNS Password Namecheap](https://i.imgur.com/QqpMLQx.png)
-4. Continue to the [SSH Key Pair](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Key-Pair) Instructions. 
+4. Continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions. 
 
 [Back to Top](#On-This-Page)
