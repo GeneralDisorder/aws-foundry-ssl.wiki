@@ -30,8 +30,10 @@ This template requires a download link for foundry. During setup, it will use th
 ## Foundry Website to Google Drive
 1. Download the Linux installation zip from https://foundryvtt.com/
 2. Upload the zip file to Google Drive.
-3. Right click the file, and then click **Get Link**.
-4. Click where it says **Restricted** and change this to **Anyone with the link**
+3. Right click the file, and then click **Get Link**. <br />
+![GDrive Foundry](https://i.imgur.com/esDcIFf.png)
+4. Click where it says **Restricted** and change this to **Anyone with the link** <br />
+![GDrive Permissions](https://i.imgur.com/uFtkqqB.png)
 5. Click **Copy link** and paste this into a text file for easy reference later.
 
 # Purchasing Your Domain
