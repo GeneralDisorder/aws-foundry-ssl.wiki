@@ -29,7 +29,7 @@ So... despite all my testing, your server doesn't work. Before you create an iss
 - [I can't use my camera or microphone](#i-cant-use-my-camera-or-microphone)
 
 ## Deployed Template Parameters
-You can review the values you input into the CloudFormation template.
+You can review the values you input into the CloudFormation template. You'll likely need to check these once you've narrowed down the suspects from the sections below.
 1. Login to AWS
 2. Navigate to the CloudFormation dashboard by searching CloudFormation in the Services dropdown.
 3. You should see your foundry stack listed, click into the stack name for your deployment.
