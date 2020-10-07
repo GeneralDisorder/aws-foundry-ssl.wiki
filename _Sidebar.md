@@ -20,3 +20,4 @@
 - ### [Accessing Foundry](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry)
   * [Final Checklist](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry#final-checklist)
   * [Troubleshooting](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry#troubleshooting)
+- ### [FAQ](https://github.com/cat-box/aws-foundry-ssl/wiki/FAQ)
