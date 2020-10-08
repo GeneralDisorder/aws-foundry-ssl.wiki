@@ -34,6 +34,7 @@ You will have to purchase a domain name from one of four supported domain regist
 Currently the template only works in the following regions:
 - us-east-1
 - us-east-2
+- us-west-1
 - us-west-2
 - eu-west-1
 - eu-central-1
