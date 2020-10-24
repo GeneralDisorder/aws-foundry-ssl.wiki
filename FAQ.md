@@ -2,6 +2,7 @@
 - [How can I delete my server entirely?](#how-can-i-delete-my-server-entirely)
 - [How do I move items into the S3 bucket?](#how-do-i-move-items-into-the-s3-bucket)
 - [Can I host multiple foundry servers on one domain?](#can-i-host-multiple-foundry-servers-on-one-domain)
+- [Is it safe to apply a Foundry update?](#is-it-safe-to-apply-a-foundry-update)
 
 ## How do I start/stop/reboot my server?
 1. Login to AWS
@@ -50,3 +51,6 @@ Assuming you have purchased additional licenses to do so, yes you can host multi
 2. The template parameter **webserverbool** must always be set to False.
 
 **Note**: You may incur extra cost from AWS for running two servers.
+
+## Is it safe to apply a Foundry update?
+Yes. However, if you created the server before Oct 23, 2020, the deployment uses rc.local to start Foundry. Don't worry if you don't know what that is, it just means after the update, you will need to [restart your instace](#how-do-i-startstopreboot-my-server) from EC2.
