@@ -53,4 +53,4 @@ Assuming you have purchased additional licenses to do so, yes you can host multi
 **Note**: You may incur extra cost from AWS for running two servers.
 
 ## Is it safe to apply a Foundry update?
-Yes. However, if you created the server before Oct 23, 2020, the deployment uses rc.local to start Foundry. Don't worry if you don't know what that is, it just means after the update, you will need to [restart your instace](#how-do-i-startstopreboot-my-server) from EC2.
+Yes. However, if you created the server before Oct 23, 2020, the deployment uses rc.local to start Foundry. Don't worry if you don't know what that is, it just means after the update, you will need to [restart your instance](#how-do-i-startstopreboot-my-server) from EC2.
