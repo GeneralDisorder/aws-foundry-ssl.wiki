@@ -36,6 +36,7 @@ Currently the template only works in the following regions:
 - us-east-2
 - us-west-1
 - us-west-2
+- eu-north-1
 - eu-west-1
 - eu-central-1
 - sa-east-1
