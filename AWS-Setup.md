@@ -6,10 +6,14 @@
    - US East (Ohio) us-east-2
    - US West (N. California) us-west-1
    - US West (Oregon) us-west-2
+   - Europe (Stockholm) eu-north-1*
    - Europe (Ireland) eu-west-1
    - Europe (Frankfurt) eu-central-1
    - South America (São Paulo) sa-east-1
    - Asia Pacific (Sydney) ap-southeast-2
+
+   \* **Make sure you select t3.micro in the deployment parameters or the stack creation will fail**<br/>Europe (Stockholm) eu-north-1 does not support t2.micro and thus, aws offers t3.micro for free tier usage.
+
 3. Pick whichever you are closest to, but even if you are not super close to any of these regions it should still run perfectly fine. If there is demand for a specific region I can always add it later.
 
 ## Creating Key Pairs
