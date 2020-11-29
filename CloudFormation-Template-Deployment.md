@@ -37,6 +37,7 @@ I have separated the parameters by the domain registrar specific parameters. Bas
 | --- | --- |
 | AdminUserPW    | This script creates an admin user in your AWS account, so you do not need to always use the root account. This will be the password for this account. |
 | FoundryDownloadLink   | This parameter needs to either be your Patreon download link, or a **public** Google Drive upload of the Linux installation files. | 
+| Instance Type | This determines the resources allocated to your EC2 instance (vCPU and Memory). t2.micro is more than sufficient for strictly hosting Foundry. If you are in eu-north-1, choose t3.micro for free tier usage. |
 
 
 ## SSL Configuration Parameters
