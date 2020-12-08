@@ -13,7 +13,7 @@
 If you are using Google or NameCheap, you will need to manually add records to your DNS before generating your API Key & Secret. These are the manual steps which I referenced earlier. If you are using GoDaddy, move on to [Generating Your API Key & Secret](#godaddy)
 
 ## If Amazon (Route 53) is your domain registrar, please note the following and continue to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions page.
-If find yourself recreating your server, Route 53 sometimes will not properly tear down your DNS records when you delete the stack. Here is how to manually delete the records. If you're creating the server for the first time, move on to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions.
+If you find yourself recreating your server, Route 53 sometimes will not properly tear down your DNS records when you delete the stack. Here is how to manually delete the records. If you're creating the server for the first time, move on to the [AWS Setup](https://github.com/cat-box/aws-foundry-ssl/wiki/AWS-Setup) Instructions.
 
 1. Login to AWS.
 2. Navigate to the Route 53 dashboard by searching **Route 53** in the **Services** dropdown.
