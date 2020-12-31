@@ -117,3 +117,13 @@ Note: You do not need to "create an email address that matches your domain."
 Not much to it here! If you don't already have one, make an AWS account to host foundry.
 
 If you're making a new account, you will have access to "free tier" for a year. Read up on that here https://aws.amazon.com/free.
+
+## AWS Best Practices
+To ensure you setup a secure account, AWS provides best practices for managing your AWS account here https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html
+
+To summarize:
+
+1. Create a strong password (combination of lower case, upper case, numbers, and symbols). Don't re-use passwords.
+2. Enable MFA in your accounts.
+3. Create an admin account to use in place of the root account. You **do not** need to manually create this here. <br/>
+   This template will automatically create an administrative IAM account for you. You should use this admin account in the future to manage your AWS services.
