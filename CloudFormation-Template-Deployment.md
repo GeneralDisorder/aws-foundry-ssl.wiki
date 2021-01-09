@@ -39,7 +39,7 @@ I have separated the parameters by the domain registrar specific parameters. Bas
 | AdminUserPW    | This is the password for the admin account. <br />Make sure it is secure and at minimum, 8 characters in length. |
 | FoundryDownloadLink   | This parameter needs to either be your Patreon download link, or a **public** Google Drive upload of the Linux installation files. | 
 | Instance Type | This determines the resources allocated to your EC2 instance (vCPU and Memory). t2.micro is more than sufficient for strictly hosting Foundry. If you are in eu-north-1, choose t3.micro for free tier usage. |
-| AMI | Do not change this field. The default value should be `/aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2`. |
+| AMI | Do not change this field. The default value should be `/aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2`.<br />This deployment uses the amazon linux 2 image and will not work with other images. |
 
 
 ## SSL Configuration Parameters
