@@ -35,9 +35,11 @@ I have separated the parameters by the domain registrar specific parameters. Bas
 ## Base Configuration Parameters
 | Parameter | Description|
 | --- | --- |
-| AdminUserPW    | This script creates an admin user in your AWS account, so you do not need to always use the root account. This will be the password for this account. |
+| AdminUserName | This script creates an admin user in your AWS account from which you should be using to manage your foundry deployment here on out. It is considered unsecure to always use the root account. |
+| AdminUserPW    | This is the password for the admin account. <br />Make sure it is secure and at minimum, 8 characters in length. |
 | FoundryDownloadLink   | This parameter needs to either be your Patreon download link, or a **public** Google Drive upload of the Linux installation files. | 
 | Instance Type | This determines the resources allocated to your EC2 instance (vCPU and Memory). t2.micro is more than sufficient for strictly hosting Foundry. If you are in eu-north-1, choose t3.micro for free tier usage. |
+| AMI | Do not change this field. The default value should be `/aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2`. |
 
 
 ## SSL Configuration Parameters
