@@ -21,4 +21,5 @@
   * [Final Checklist](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry#final-checklist)
   * [Troubleshooting](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry#troubleshooting)
 - ### [SSH Access](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Access)
+- ### [Patches](https://github.com/cat-box/aws-foundry-ssl/wiki/Patches)
 - ### [FAQ](https://github.com/cat-box/aws-foundry-ssl/wiki/FAQ)
