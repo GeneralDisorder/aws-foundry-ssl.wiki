@@ -8,7 +8,7 @@
 # Rc.local to Systemd Service
 This is a QoL patch and is entirely optional.
 
-We initially used rc.local out of convenience but ideally, it shouldn't be used to run foundry. This fixes that.
+Deployments prior to Oct 23, 2020 initially used rc.local out of convenience but ideally, it shouldn't be used to run foundry. This fixes that.
 
 ### Instructions
 1. SSH into the EC2 server. If you require instructions on how to do so, follow the [SSH Access](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Access) Instructions.
