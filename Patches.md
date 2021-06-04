@@ -1,11 +1,31 @@
 | Patch | Release Date | Template Application |
 | ----- | ------------ | ---------------- |
+| [Rc.local to Systemd Service](#rclocal-to-systemd-service) | June 3rd, 2021 | N/A
 | [FoundryVTT Update](#foundryvtt-update) | June 3rd, 2021 | ALL |
 | [Node.js v14.x (0.8.0 Compatibility Patch)](#nodejs-v14x-080-compatibility-patch) | March 23rd, 2021 | v1-1 to v1-6 |
 | [Certificate Renewal](#Certificate-Renewal) | January 15th, 2021 | v1-1 to v1-5 |
 
+# Rc.local to Systemd Service
+This is a QoL patch and is entirely optional.
+
+We initially used rc.local out of convenience but ideally, it shouldn't be used to run foundry. This fixes that.
+
+### Instructions
+1. SSH into the EC2 server. If you require instructions on how to do so, follow the [SSH Access](https://github.com/cat-box/aws-foundry-ssl/wiki/SSH-Access) Instructions.
+2. When you have successfully opened a terminal to your server, type the commands after the $ sign below. <br />
+**Hit return/enter after each line.**
+
+    ``` bash
+    $ sudo su
+    $ wget https://raw.githubusercontent.com/cat-box/aws-foundry-ssl/master/patches/sytemd_service.sh
+    $ chmod a+x systemd_service.sh
+    $ ./systemd_service.sh
+    $ rm systemd_service.sh
+    ```
+3. Restart the EC2 instance and that's it!
+
 # FoundryVTT Update
-Foundry 0.8.x onwards requires Node.js v14 and later. Although technically, this deployment shouldn't need a full reinstall, it doesn't properly recognize when Node.js has been updated and I can't figure out why... So instead, I've gone the nuclear route. This script will perform a full reinstall automatically.
+Foundry 0.8.x onwards requires Node.js v14 and later. Although technically, this deployment shouldn't need a full reinstall, it doesn't always properly recognize when Node.js has been updated and I can't figure out why... So instead, I've gone the nuclear route. This script will perform a full reinstall automatically.
 
 ### Requirements:
 - [x] Node.js v14 or later installed ([Node.js v14.x (0.8.0 Compatibility Patch)](#nodejs-v14x-080-compatibility-patch))
