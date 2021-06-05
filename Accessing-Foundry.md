@@ -18,7 +18,7 @@ Lets go through a checklist to make sure you're fully set up. If you run into an
 ![SSL Encrypted](https://i.imgur.com/sGnfRK4.jpg)
 - [ ] You are able to use your webcam and microphone in foundry.
 
-If you checked everything off, then that's it from me! You're all set to go 🥳
+If you checked everything off, you're all set to go! Make sure to check for [patches](https://github.com/cat-box/aws-foundry-ssl/wiki/Patches) if you run into any bugs down the line. That's it from me, enjoy! 🥳
 
 # Troubleshooting
 So... despite all my testing, your server doesn't work. Before you create an issue, take a gander through the troubleshooting section. I've tried to help you narrow down what to look for if a specific component isn't working.
