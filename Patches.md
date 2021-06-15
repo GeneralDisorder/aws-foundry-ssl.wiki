@@ -66,8 +66,6 @@ This update will require a download link to the zip file for the version of foun
 # Node.js v14.x (0.8.0 Compatibility Patch)
 Deployments created prior to March 23rd, 2021 using templates v1-6 and earlier use node v12.x. Foundry VTT 0.8.6 release requires version 14.x of Node.js. Regardless of whether or not you are running 0.8.x, you can apply this patch. **Make sure you create a backup of your world(s) before proceeding.**
 
-> Hello! 0.8.6 STABLE has finally been released! That being said audio/video integration IS NOT WORKING at this time. This is a known bug from Foundry.  If you'd like more information, you can find it in their [release notes](https://foundryvtt.com/releases/0.8.6). 
-
 ### More Information:
 Official Release Notes: [Foundry VTT Version 0.8.0](https://foundryvtt.com/releases/0.8.0)<br />
 Reddit Thread: [TLDR Reddit Thread](https://www.reddit.com/r/FoundryVTT/comments/llebxl/foundry_vtt_080_alpha_and_0710_release/)
