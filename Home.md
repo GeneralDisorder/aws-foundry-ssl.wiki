@@ -31,18 +31,7 @@ You will have to purchase a domain name from one of four supported domain regist
 - https://aws.amazon.com/ec2/pricing/on-demand/
 
 ## Template Details
-Currently the template only works in the following regions:
-- us-east-1
-- us-east-2
-- us-west-1
-- us-west-2
-- eu-north-1
-- eu-west-1
-- eu-central-1
-- sa-east-1
-- ap-southeast-2
-
-The template uses a vanilla Amazon Linux 2 AMI.
+The template works in all regions and uses a vanilla Amazon Linux 2 AMI.
 
 Snapshots occur everyday at 12 PM UTC if Daily was selected, and every Monday at 12PM UTC if weekly was selected.
 
