@@ -22,6 +22,8 @@ Alternatively, if I purchased the domain **example.com** specifically to host fo
 # Foundry Download Link
 This template requires a download link for foundry. During setup, it will use this link to download and setup foundry on the server. If you are using a patreon link, follow the [Patreon](#patreon) section. If you are downloading directly from foundry, follow the [Foundry Website to Google Drive](#foundry-website-to-google-drive) section.
 
+Note that timed URLs from Foundry do work but typically end up failing due to the 300 second timeout.
+
 ## Patreon
 1. Go to your patreon page and grab the link for the Linux version of foundry. <br /> It should look like this:
 `https://foundryvtt.s3-us-west-2.amazonaws.com/releases/[AccessKey]/FoundryVirtualTabletop-linuxx64.zip`
