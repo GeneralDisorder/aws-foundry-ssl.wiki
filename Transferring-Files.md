@@ -14,7 +14,9 @@
     + [Transferring Files](#transferring-files)
   * [Mac](#mac)
 
-If you would like to transfer files between the foundry server and your computer, you will want to set up WinSCP or CyberDuck. This provides an interface for file transfer without having to use command line. If you don't think you'll need this, skip on ahead to [Accessing Foundry](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry).
+If you would like to transfer files between the foundry server and your computer, you will want to set up WinSCP or CyberDuck. Ideally, you shouldn't be transferring anything to the ec2 instance, that is what the [S3 bucket](https://s3.console.aws.amazon.com/s3/buckets) is for.
+
+This provides an interface for file transfer without having to use command line. If you don't think you'll need this, skip on ahead to [Accessing Foundry](https://github.com/cat-box/aws-foundry-ssl/wiki/Accessing-Foundry).
 
 # Opening Port 22
 Before you connect to the server, you will need to open up port 22 in the EC2 Security Group. When opened, it allows for SFTP and SSH access. Aka, you will be able to use WinSCP or CyberDuck to access the files in your server.
