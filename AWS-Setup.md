@@ -1,18 +1,9 @@
 ## Changing Regions
 1. Log in to AWS, and in the top right-hand corner of the home page you should see a location. <br />
 ![Regions](https://i.imgur.com/D5ybA4L.jpg)
-2. Click the dropdown. There are currently only 9 regions supported with this deployment so you need to select one of the following values
-   - US East (N. Virginia) us-east-1
-   - US East (Ohio) us-east-2
-   - US West (N. California) us-west-1
-   - US West (Oregon) us-west-2
-   - Europe (Stockholm) eu-north-1*
-   - Europe (Ireland) eu-west-1
-   - Europe (Frankfurt) eu-central-1
-   - South America (São Paulo) sa-east-1
-   - Asia Pacific (Sydney) ap-southeast-2
+2. Click the dropdown. All regions are now supported. 
 
-   \* **eu-north-1: Make sure you select t3.micro in the deployment parameters or the stack creation will fail**<br/>Europe (Stockholm) eu-north-1 does not support t2.micro and thus, aws offers t3.micro for free tier usage.
+   \* **There may be regions which do not support t2.micro. Make sure you select t3.micro in the deployment parameters or stack creation will fail**<br/><br/>**Known Regions**<br/>Europe (Stockholm) eu-north-1 does not support t2.micro and thus, aws offers t3.micro for free tier usage.
 
 3. Pick whichever you are closest to, but even if you are not super close to any of these regions it should still run perfectly fine. If there is demand for a specific region I can always add it later.
 
