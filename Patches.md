@@ -1,3 +1,5 @@
+# ⚠️ Backup before applying patches
+
 | Patch | Release Date | Template Application |
 | ----- | ------------ | ---------------- |
 | [Rc.local to Systemd Service](#rclocal-to-systemd-service) | June 3rd, 2021 | N/A
